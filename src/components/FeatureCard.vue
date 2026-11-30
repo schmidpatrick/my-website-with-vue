@@ -7,12 +7,12 @@
     >
       <div class="flex flex-col gap-4 items-center sm:items-start">
         <div class="flex flex-col gap-2">
-          <span class="text-base text-center font-medium sm:text-start">{{
-            currentProject.title
-          }}</span>
           <p class="text-xs text-center text-muted-foreground sm:text-start">
             {{ currentProject.year }} • {{ currentProject.scope }}
           </p>
+          <span class="text-base text-center font-medium sm:text-start">{{
+            currentProject.title
+          }}</span>
         </div>
         <p class="text-sm text-muted-foreground text-center sm:text-start">
           {{ currentProject.description }}

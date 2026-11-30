@@ -4,15 +4,15 @@
       <div class="grid gap-8 items-end mt-12 sm:mt-24 sm:mb-12 sm:grid-cols-12">
         <div class="sm:col-span-7">
           <h1>
-            Patrick Schmid&nbsp;—<br />a product engineer bridging code, design
-            & business.
+            Patrick Schmid&nbsp;&mdash;<br />a product engineer bridging code,
+            design & business.
           </h1>
         </div>
         <div class="sm:col-span-5">
-          <p class="max-w-prose">
-            Welcome to my portfolio. Here I share my work and thoughts for you
-            to explore. Get your favorite beverage and see what I did so far and
-            what I'm up to next.
+          <p class="max-w-prose text-pretty">
+            Here I share my work, ideas and experiments for you to explore. Get
+            your favorite beverage and see what I did so far and what I'm up to
+            next.
           </p>
         </div>
       </div>
@@ -33,10 +33,11 @@
         />
         <p class="max-w-md">
           I've worn a few hats over the years — from running my own startup to
-          working as a front-end developer and UX/UI designer. I enjoy working
-          in the in-between, connecting different disciplines and getting into
-          the nerdy details along the way. I like figuring things out, building
-          things, and seeing where they can go.
+          working as a front-end developer and UX/UI designer. I enjoy
+          connecting different disciplines, bringing user needs and technical
+          possibilities together, and getting into the nerdy details along the
+          way. I like figuring things out, building things, and seeing where
+          they can go.
         </p>
       </div>
     </Container>

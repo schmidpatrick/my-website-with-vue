@@ -37,7 +37,7 @@
       </div>
 
       <div class="py-6 text-sm border-t mt-12">
-        <span> © {{ currentYear }} Patrick Schmid. All rights reserved. </span>
+        <span> © {{ currentYear }} Patrick Schmid</span>
       </div>
     </div>
   </footer>

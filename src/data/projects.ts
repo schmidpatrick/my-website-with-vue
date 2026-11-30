@@ -16,7 +16,8 @@ export const projects: Project[] = [
   {
     id: "mobility-app",
     title: "Do we really need another public transport app?",
-    description: "A different look at a redesign of a public transport app.",
+    description:
+      "Rethinking the information hierarchy of a public transport app.",
     role: "Product Designer",
     focus: "Journey planning, Information hierarchy",
     scope: "Concept redesign",
