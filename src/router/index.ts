@@ -4,9 +4,31 @@ import MobilityAppPage from "@/pages/projects/MobilityAppPage.vue";
 import PrivacyPolicyPage from "@/pages/PrivacyPolicyPage.vue";
 
 const routes = [
-  { path: "/", component: HomePage },
-  { path: "/projects/mobility-app", component: MobilityAppPage },
-  { path: "/privacy-policy", component: PrivacyPolicyPage },
+  {
+    path: "/",
+    name: "Home",
+    component: HomePage,
+    meta: {
+      title: "Patrick Schmid — UX/UI Designer and Frontend Developer",
+      description: "I'm a product engineer bridging code, design and business.",
+    },
+  },
+  {
+    path: "/projects/mobility-app",
+    name: "Mobility app",
+    component: MobilityAppPage,
+    meta: {
+      title: "Public transport app concept redesign — Patrick Schmid",
+      description:
+        "Rethinking the information hierarchy of a public transport app.",
+    },
+  },
+  {
+    path: "/privacy-policy",
+    name: "Privacy",
+    component: PrivacyPolicyPage,
+    meta: { title: "Privacy policy — Patrick Schmid" },
+  },
   { path: "/:pathMatch(.*)*", component: HomePage }, // TODO: add not found page
 ];
 
@@ -20,4 +42,25 @@ export const router = createRouter({
 
     return { top: 0 };
   },
+});
+
+// NOTE: Client side meta updates. Consider prerendering for later.
+router.afterEach((to) => {
+  document.title =
+    (to.meta.title as string) ||
+    "Patrick Schmid — UX/UI Designer and Frontend Developer";
+
+  const description =
+    (to.meta.description as string) ||
+    "I'm a product engineer bridging code, design and business.";
+
+  let metaDescription = document.querySelector("meta[name='description']");
+
+  if (!metaDescription) {
+    metaDescription = document.createElement("meta");
+    metaDescription.setAttribute("name", "description");
+    document.head.appendChild(metaDescription);
+  }
+
+  metaDescription.setAttribute("content", description);
 });
