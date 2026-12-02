@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from "vue-router";
 import HomePage from "@/pages/HomePage.vue";
 import MobilityAppPage from "@/pages/projects/MobilityAppPage.vue";
+import KombpoPage from "@/pages/projects/KombpoPage.vue";
 import PrivacyPolicyPage from "@/pages/PrivacyPolicyPage.vue";
 
 const routes = [
@@ -21,6 +22,16 @@ const routes = [
       title: "Public transport app concept redesign — Patrick Schmid",
       description:
         "Rethinking the information hierarchy of a public transport app.",
+    },
+  },
+  {
+    path: "/projects/kombpo",
+    name: "kombpo",
+    component: KombpoPage,
+    meta: {
+      title: "Kom[bp]o — a new way to create sound together — Patrick Schmid",
+      description:
+        "Kom[bp]o is an interactive sound installation in which up to twelve participants create a musical environment in constant change.",
     },
   },
   {

@@ -22,6 +22,14 @@
       <RouterLink :to="projects[0].path" class="hover:cursor-pointer">
         <FeatureCard />
       </RouterLink>
+      <div class="mt-8">
+        <ListItem
+          :year="kombpo?.year"
+          :title="kombpo?.title"
+          :scope="kombpo?.scope"
+          :path="kombpo?.path"
+        ></ListItem>
+      </div>
     </Container>
     <Container>
       <SectionHeader> About </SectionHeader>
@@ -121,4 +129,7 @@ import SectionHeader from "@/components/SectionHeader.vue";
 import ImageWithFallback from "@/components/ImageWithFallback.vue";
 import patrick from "@/assets/images/patrick-square.png";
 import { Icon } from "@iconify/vue";
+import ListItem from "@/components/ListItem.vue";
+
+const kombpo = projects.find((p) => p.id === "kombpo");
 </script>
