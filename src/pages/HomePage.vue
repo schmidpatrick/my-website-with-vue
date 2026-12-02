@@ -39,7 +39,7 @@
           alt="An image of myself."
           class="w-32 h-full rounded-3xl"
         />
-        <p class="max-w-md">
+        <p class="max-w-prose">
           I've worn a few hats over the years — from running my own startup to
           working as a front-end developer and UX/UI designer. I enjoy
           connecting different disciplines, bringing user needs and technical

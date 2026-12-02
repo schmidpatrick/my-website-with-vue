@@ -1,6 +1,6 @@
 <template>
-  <footer class="w-full px-6 mt-40 text-muted-foreground">
-    <div class="mx-auto max-w-4xl">
+  <footer class="w-full mt-40 text-muted-foreground">
+    <div class="mx-auto max-w-5xl px-6">
       <div
         class="flex flex-col gap-12 sm:flex-row sm:items-start sm:justify-between sm:gap-16"
       >
